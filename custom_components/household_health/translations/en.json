@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add Person Health & Fasting Device",
+        "description": "Select an existing Home Assistant user/person and their biological health profile. Leave Work Shift Calendar empty for standard daytime routines.",
+        "data": {
+          "selected_user": "Home Assistant Person / User",
+          "display_name": "Custom Name Override (leave blank to use Person name)",
+          "sex_profile": "Biological Health Tracking Profile",
+          "work_calendar": "Work Shift Calendar (optional, e.g. United Work)",
+          "height_inches": "Height (inches)",
+          "age_years": "Age (years)",
+          "activity_level": "Baseline Activity Level",
+          "goal_mode": "Calorie Target Mode (Mifflin-St Jeor TDEE vs Manual)",
+          "notify_service": "Mobile Notify Override (keep 'auto' to resolve from Person)"
+        }
+      }
+    },
+    "error": {
+      "no_user_selected": "Please select a Home Assistant user or enter a display name."
+    },
+    "abort": {
+      "already_configured": "This person already has a Household Health device configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Update Health Profile & Schedule Settings",
+        "data": {
+          "sex_profile": "Biological Health Tracking Profile",
+          "work_calendar": "Work Shift Calendar (optional)",
+          "height_inches": "Height (inches)",
+          "age_years": "Age (years)",
+          "activity_level": "Baseline Activity Level",
+          "goal_mode": "Calorie Target Mode",
+          "notify_service": "Mobile Notify Override ('auto' = Person tracker)"
+        }
+      }
+    }
+  }
+}

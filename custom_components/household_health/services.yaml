@@ -1,0 +1,135 @@
+log_intake:
+  name: Log Macros, Water, Caffeine or Snacks
+  description: Adds calories, macros, water, caffeine, electrolytes, or protein snacks to a person's active cycle.
+  fields:
+    person:
+      name: Person
+      description: Person slug or name (e.g., nathan or hannah).
+      required: true
+      example: "nathan"
+      selector:
+        text:
+    calories:
+      name: Calories (kcal)
+      default: 0
+      selector:
+        number:
+          min: 0
+          max: 3000
+          step: 10
+    protein_g:
+      name: Protein (g)
+      default: 0
+      selector:
+        number:
+          min: 0
+          max: 200
+          step: 1
+    carbs_g:
+      name: Carbs (g)
+      default: 0
+      selector:
+        number:
+          min: 0
+          max: 300
+          step: 1
+    fiber_g:
+      name: Fiber (g)
+      default: 0
+      selector:
+        number:
+          min: 0
+          max: 60
+          step: 1
+    water_oz:
+      name: Water (oz)
+      default: 0
+      selector:
+        number:
+          min: 0
+          max: 128
+          step: 4
+    caffeine_servings:
+      name: Caffeine Servings
+      default: 0
+      selector:
+        number:
+          min: 0
+          max: 3
+          step: 1
+    electrolyte_servings:
+      name: Zero-Caf Electrolyte Servings
+      default: 0
+      selector:
+        number:
+          min: 0
+          max: 3
+          step: 1
+    protein_snacks:
+      name: Protein Snacks
+      default: 0
+      selector:
+        number:
+          min: 0
+          max: 5
+          step: 1
+
+start_fast:
+  name: Start Fast
+  description: Starts or backdates a person's fast.
+  fields:
+    person:
+      name: Person
+      required: true
+      example: "nathan"
+      selector:
+        text:
+    backdate_minutes:
+      name: Backdate Minutes
+      default: 0
+      selector:
+        number:
+          min: 0
+          max: 360
+          step: 15
+
+break_fast:
+  name: Break Fast & Open Eating Window
+  description: Ends active fast, records streak, and opens the eating window.
+  fields:
+    person:
+      name: Person
+      required: true
+      example: "nathan"
+      selector:
+        text:
+    backdate_minutes:
+      name: Backdate Minutes
+      default: 0
+      selector:
+        number:
+          min: 0
+          max: 360
+          step: 15
+
+toggle_fast:
+  name: Toggle Fast / Eating Window
+  description: Toggles between active fast and open eating window for a person.
+  fields:
+    person:
+      name: Person
+      required: true
+      example: "nathan"
+      selector:
+        text:
+
+reset_cycle:
+  name: Rollover & Reset Daily/Wake Cycle
+  description: Snapshots yesterday's totals and resets current cycle macros, water, counters, and daily switches.
+  fields:
+    person:
+      name: Person
+      required: true
+      example: "nathan"
+      selector:
+        text:
